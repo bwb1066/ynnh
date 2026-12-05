@@ -139,7 +139,7 @@ function buildHelp(nav, item = {}) {
 }
 
 /**
- * "Ask Cove" tile — opens the Brand Concierge modal. Like Help, it's a UI
+ * "Ask Cove" tile — opens the Brand Chat modal. Like Help, it's a UI
  * affordance rather than content, so it's synthesized in code when the DA
  * fragment doesn't author it; an authored row (label "Ask Cove", "Cove" or
  * "Concierge") wins and supplies its own icon.
